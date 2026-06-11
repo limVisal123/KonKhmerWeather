@@ -103,31 +103,7 @@ export default function Home() {
         </div>
 
         {/* All cities grid */}
-        <div>
-          <h2
-            className="text-white/50 text-xs font-semibold uppercase tracking-widest mb-4"
-            style={{ fontFamily: "Outfit, sans-serif" }}
-          >
-            All Provinces
-          </h2>
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-2">
-            {cambodiaCities.map((city) => (
-              <a
-                key={city.name}
-                href={`/weather/${city.name.toLowerCase().replace(/\s+/g, "-").replace(/[éèê]/g, "e")}`}
-                className="glass rounded-xl px-3 py-2.5 flex items-center gap-2 hover:bg-white/10 transition-all duration-200 group"
-              >
-                <span className="text-blue-400/60 text-sm">📍</span>
-                <div>
-                  <p className="text-white/80 text-xs font-medium group-hover:text-white transition-colors">
-                    {city.name}
-                  </p>
-                  <p className="text-white/30 text-[10px]">{city.province}</p>
-                </div>
-              </a>
-            ))}
-          </div>
-        </div>
+      
 
         <footer className="text-center text-white/20 text-xs pb-6 pt-4">
           KonKhmerWeather — Powered by OpenWeather API
